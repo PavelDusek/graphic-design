@@ -8,7 +8,7 @@
    version="1.1"
    id="svg8"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="Trajektory_of_disease_individual.svg"
+   sodipodi:docname="Trajectory_of_disease_individual.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -26,8 +26,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.98994949"
-     inkscape:cx="555.07882"
-     inkscape:cy="387.3935"
+     inkscape:cx="576.29203"
+     inkscape:cy="419.71838"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -61,130 +61,144 @@
        x="256.83719"
        y="77.528374"
        id="text255"
-       transform="translate(-29.482143,-1.1339287)"><tspan
+       transform="translate(-16.888115,-11.873058)"><tspan
          x="256.83719"
          y="77.528374"
-         id="tspan5"><tspan
+         id="tspan16"><tspan
            style="fill:#008000"
-           id="tspan3">effective rehabilitation: </tspan></tspan><tspan
+           id="tspan4">effective rehabilitation: </tspan></tspan><tspan
          x="256.83719"
          y="82.779229"
-         id="tspan7"><tspan
+         id="tspan25"><tspan
            style="fill:#008000"
-           id="tspan6">hemiparesis, wheelchair use
+           id="tspan18">hemiparesis,
 </tspan></tspan><tspan
          x="256.83719"
          y="88.030083"
-         id="tspan9"><tspan
+         id="tspan27"><tspan
            style="fill:#008000"
-           id="tspan8">expressive aphasia, probably </tspan></tspan><tspan
+           id="tspan26">wheelchair use
+</tspan></tspan><tspan
          x="256.83719"
          y="93.280938"
-         id="tspan12"><tspan
+         id="tspan29"><tspan
            style="fill:#008000"
-           id="tspan10">language comprehension and
+           id="tspan28">expressive aphasia,
 </tspan></tspan><tspan
          x="256.83719"
          y="98.531792"
-         id="tspan15"><tspan
+         id="tspan32"><tspan
            style="fill:#008000"
-           id="tspan14">understating of emotions </tspan></tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#008000;fill-opacity:1;stroke:#008000;stroke-width:0.114149"
-       x="256.83719"
-       y="77.528374"
-       id="text255-6"
-       transform="rotate(-25.43999,321.81155,210.6572)"><tspan
+           id="tspan30">probably </tspan><tspan
+           style="fill:#008000"
+           id="tspan31">language </tspan></tspan><tspan
          x="256.83719"
-         y="77.528374"
-         id="tspan16">best case</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-width:0.114149"
-       x="256.83719"
-       y="77.528374"
-       id="text255-6-3"
-       transform="rotate(46.406208,167.13693,45.263539)"><tspan
+         y="103.78265"
+         id="tspan34"><tspan
+           style="fill:#008000"
+           id="tspan33">comprehension and
+</tspan></tspan><tspan
          x="256.83719"
-         y="77.528374"
-         id="tspan18">worst case</tspan></text>
+         y="109.0335"
+         id="tspan36"><tspan
+           style="fill:#008000"
+           id="tspan35">understating of emotions </tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#000080;fill-opacity:1;stroke:#000080;stroke-width:0.114149"
        x="256.83719"
        y="77.528374"
        id="text255-6-3-6"
-       transform="translate(-28.99886,44.176949)"><tspan
+       transform="rotate(-0.24579625,10135.944,4119.1388)"><tspan
          x="256.83719"
          y="77.528374"
-         id="tspan23">most probable case</tspan></text>
+         id="tspan37">most probable case</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#008000;fill-opacity:1;stroke:#008000;stroke-width:0.114149"
+       x="256.83719"
+       y="77.528374"
+       id="text255-6-3-6-9"
+       transform="rotate(-0.24579625,-3672.1024,4088.3131)"><tspan
+         x="256.83719"
+         y="77.528374"
+         id="tspan38">best case</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-width:0.114149"
+       x="256.83719"
+       y="77.528374"
+       id="text255-6-3-6-9-0"
+       transform="rotate(-0.24579625,20077.995,4139.2564)"><tspan
+         x="256.83719"
+         y="77.528374"
+         id="tspan39">worst case</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.44604px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.111151"
-       x="239.11824"
+       x="239.92886"
        y="128.80496"
        id="text255-2"><tspan
          sodipodi:role="line"
-         x="239.11824"
+         x="239.92886"
          y="128.80496"
          style="line-height:1.15;fill:#000080;stroke-width:0.111151"
          id="tspan4-7">exhaustion of reserves and</tspan><tspan
          sodipodi:role="line"
-         x="239.11824"
+         x="239.92886"
          y="133.91791"
          style="line-height:1.15;fill:#000080;stroke-width:0.111151"
          id="tspan13">noneffective rehabilitation:</tspan><tspan
          sodipodi:role="line"
-         x="239.11824"
+         x="239.92886"
          y="139.03085"
          style="line-height:1.15;fill:#000080;stroke-width:0.111151"
          id="tspan19">tracheostomy,</tspan><tspan
          sodipodi:role="line"
-         x="239.11824"
+         x="239.92886"
          y="144.1438"
          style="line-height:1.15;fill:#000080;stroke-width:0.111151"
          id="tspan17">possibly weaning</tspan><tspan
          sodipodi:role="line"
-         x="239.11824"
+         x="239.92886"
          y="149.25674"
          style="line-height:1.15;fill:#000080;stroke-width:0.111151"
          id="tspan20">of mechanical ventilation</tspan><tspan
          sodipodi:role="line"
-         x="239.11824"
+         x="239.92886"
          y="154.36969"
          style="line-height:1.15;fill:#000080;stroke-width:0.111151"
          id="tspan6-6">bedbound</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.44604px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.111151"
-       x="246.74287"
+       x="239.75548"
        y="166.69106"
        id="text255-2-6"><tspan
          sodipodi:role="line"
-         x="246.74287"
+         x="239.75548"
          y="166.69106"
          style="line-height:1.15;fill:#ff0000;stroke-width:0.111151"
          id="tspan6-6-8">complications</tspan><tspan
          sodipodi:role="line"
-         x="246.74287"
+         x="239.75548"
          y="171.804"
          style="line-height:1.15;fill:#ff0000;stroke-width:0.111151"
          id="tspan21">leading to death</tspan></text>
     <path
        style="fill:none;stroke:#ff0000;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1"
-       d="m 33.261904,17.764881 c 14.741071,-2.645833 10.128676,77.35191 19.276786,85.044639 8.166962,6.86767 17.667931,-1.68696 27.214285,4.15774 10.07077,6.16578 1.411446,15.16219 12.095238,20.03274 16.168057,7.37073 10.213547,28.53517 23.245537,10.01637 7.65075,-10.87193 18.04681,-14.75354 19.08779,-4.72471 4.14827,39.96471 15.42148,22.3998 20.41072,6.4256 6.58361,-21.07889 36.04887,-5.69822 56.69642,-15.875"
+       d="m 32.316964,45.735119 c 14.741071,-2.645833 11.073616,49.381672 20.221726,57.074401 8.166962,6.86767 17.667931,-1.68696 27.214285,4.15774 10.07077,6.16578 1.411446,15.16219 12.095238,20.03274 16.168057,7.37073 10.213547,28.53517 23.245537,10.01637 7.65075,-10.87193 18.04681,-14.75354 19.08779,-4.72471 4.14827,39.96471 15.42148,22.3998 20.41072,6.4256 6.58361,-21.07889 36.04887,-5.69822 56.69642,-15.875"
        id="path1"
        sodipodi:nodetypes="cssssssc" />
     <path
-       style="fill:none;stroke:#000080;stroke-width:1.5;stroke-dasharray:0.750001, 0.750001;stroke-dashoffset:0;stroke-opacity:1"
+       style="fill:none;stroke:#000080;stroke-width:0.9;stroke-dasharray:1.8,0.9;stroke-dashoffset:0;stroke-opacity:1"
        d="m 210.15476,123.97619 78.24107,-0.75595 v 0"
        id="path8" />
     <path
-       style="fill:none;stroke:#ff0000;stroke-width:1.5;stroke-dasharray:0.750001, 0.750001;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 208.26488,124.35417 c 14.67632,18.00281 31.6944,23.74571 34.39583,45.35714 v 0"
+       style="fill:none;stroke:#ff0000;stroke-width:0.9;stroke-dasharray:1.8, 0.9;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 209.46759,123.28509 c 18.28446,14.52831 27.01718,21.60756 25.97684,45.08987"
        id="path11"
-       sodipodi:nodetypes="ccc" />
+       sodipodi:nodetypes="cc" />
     <text
        xml:space="preserve"
        style="font-size:3.175px;line-height:0.5;writing-mode:lr-tb;direction:ltr;fill:none;stroke:#ff0000;stroke-width:1.5;stroke-dasharray:0.750001, 0.750001;stroke-dashoffset:0;stroke-opacity:1"
@@ -198,13 +212,13 @@
          y="164.04167" /></text>
     <text
        xml:space="preserve"
-       style="font-size:5.64444px;line-height:0;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:1.5;stroke-opacity:0.396078"
+       style="font-size:5.64444px;line-height:0;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#808080;stroke:none;stroke-width:1.5;stroke-opacity:0.396078"
        x="75.973213"
        y="164.79762"
        id="text22"><tspan
          sodipodi:role="line"
          id="tspan22"
-         style="stroke:none;stroke-width:1.5;fill:#000000"
+         style="stroke:none;stroke-width:1.5;fill:#808080"
          x="75.973213"
          y="164.79762">summarize previous course</tspan></text>
     <text
@@ -242,58 +256,85 @@
          y="180.96324">past</tspan></text>
     <text
        xml:space="preserve"
-       style="font-size:5.64444px;line-height:0;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;stroke:none;stroke-width:1.5;stroke-opacity:0.396078"
-       x="215.62891"
-       y="161.68062"
+       style="font-size:5.64444px;line-height:0;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#808080;stroke:none;stroke-width:1.5;stroke-opacity:0.396078"
+       x="190.77284"
+       y="132.81552"
        id="text22-2"><tspan
          id="tspan22-0"
-         style="fill:#000000;stroke:none;stroke-width:1.5"
-         x="215.62891"
-         y="161.68062"
+         style="fill:#808080;stroke:none;stroke-width:1.5"
+         x="190.77284"
+         y="132.81552"
          sodipodi:role="line">outline future</tspan></text>
     <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#808080;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
        d="m 68.070524,158.48037 c 9.596234,-44.69147 3.371232,-46.92 3.371232,-46.92"
        id="path22" />
     <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.386693;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#808080;stroke-width:0.527;stroke-dasharray:none;stroke-opacity:1"
+       d="M 199.89491,122.50827 C 219.79155,91.418407 233.61732,86.929174 233.61732,86.929174"
+       id="path22-6"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#808080;stroke-width:0.386693;stroke-dasharray:none;stroke-opacity:1"
        d="M 68.283996,158.84141 C 90.357581,133.35299 85.734065,130.5738 85.734065,130.5738"
        id="path22-7" />
     <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.415819;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#808080;stroke-width:0.415819;stroke-dasharray:none;stroke-opacity:1"
        d="M 68.214771,158.09838 C 106.60705,141.15313 98.56542,139.30546 98.56542,139.30546"
        id="path22-7-9" />
     <path
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.500834;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-opacity:1;stroke:#808080;stroke-width:0.527;stroke-dasharray:none;stroke-opacity:1"
+       d="m 222.63838,127.7366 c 6.95253,0.28445 9.90079,5.4419 9.90079,5.4419"
+       id="path22-7-9-1"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#808080;stroke-width:0.526778;stroke-dasharray:none;stroke-opacity:1"
+       d="m 223.35323,156.3488 c -14.1347,-0.96759 -25.08312,-15.18617 -25.08312,-15.18617"
+       id="path22-7-9-5"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#808080;stroke-width:0.500834;stroke-dasharray:none;stroke-opacity:1"
        d="M 67.920999,158.01954 C 143.67624,145.56127 127.80858,144.20285 127.80858,144.20285"
        id="path22-7-9-6" />
     <path
        id="rect22"
-       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#808080;fill-opacity:1;stroke:#808080;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
        d="m 70.362015,110.21037 -0.299249,4.20525 4.504509,-3.90599 z" />
     <path
+       id="rect22-5"
+       style="fill:#808080;fill-opacity:1;stroke:#808080;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
+       d="m 236.21453,86.099361 -3.62039,-2.160198 1.46018,5.780592 z" />
+    <path
        id="rect22-6"
-       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#808080;fill-opacity:1;stroke:#808080;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
        d="m 87.375574,128.89813 -4.018181,1.27588 5.294057,2.74232 z" />
     <path
        id="rect22-61"
-       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#808080;fill-opacity:1;stroke:#808080;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
        d="m 101.03837,137.86359 -4.21571,0.0376 4.25333,4.17809 z" />
     <path
        id="rect22-7"
-       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#808080;fill-opacity:1;stroke:#808080;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
        d="m 130.98602,144.06342 -4.14185,-0.78653 3.35531,4.9284 z" />
+    <path
+       id="rect22-7-2"
+       style="fill:#808080;fill-opacity:1;stroke:#808080;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
+       d="m 224.79681,157.24673 -1.99958,-3.7115 -1.71194,5.71109 z" />
+    <path
+       id="rect22-7-2-7"
+       style="fill:#808080;fill-opacity:1;stroke:#808080;stroke-width:0.153051;stroke-dasharray:none;stroke-opacity:1"
+       d="m 233.85845,133.40123 -1.99958,-3.7115 -1.71194,5.71109 z" />
     <text
        xml:space="preserve"
-       style="font-size:5.64444px;line-height:0;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
-       x="218.62646"
-       y="169.18161"
+       style="font-size:5.64444px;line-height:0;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.499999;stroke-dasharray:none;stroke-opacity:1"
+       x="194.30495"
+       y="137.64381"
        id="text24"><tspan
          sodipodi:role="line"
          id="tspan24"
-         style="fill:#000000;stroke:none;stroke-width:0.5"
-         x="218.62646"
-         y="169.18161">scenarios</tspan></text>
+         style="fill:#808080;stroke:none;stroke-width:0.5"
+         x="194.30495"
+         y="137.64381">scenarios</tspan></text>
   </g>
   <g
      inkscape:label="Layer 1"
@@ -347,16 +388,52 @@
        style="fill:#000000;stroke:#000000;stroke-width:0.2873348;stroke-miterlimit:4;stroke-dasharray:none" />
     <text
        id="text896"
-       y="59.021507"
-       x="-177.7881"
+       y="56.942638"
+       x="-183.83572"
        style="font-style:normal;font-weight:normal;font-size:6.46428px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.161607"
        xml:space="preserve"
        transform="rotate(-90)"><tspan
          style="stroke-width:0.161607"
-         y="59.021507"
-         x="-177.7881"
+         y="56.942638"
+         x="-183.83572"
          sodipodi:role="line"
-         id="tspan4550">intracerebral hemorrhage</tspan></text>
+         id="tspan4550">intracerebral</tspan></text>
+    <text
+       id="text896-61"
+       y="63.688145"
+       x="-184.97894"
+       style="font-style:normal;font-weight:normal;font-size:6.46428px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.161607"
+       xml:space="preserve"
+       transform="rotate(-90)"><tspan
+         style="stroke-width:0.161607"
+         y="63.688145"
+         x="-184.97894"
+         sodipodi:role="line"
+         id="tspan4550-8">hemorrhage</tspan></text>
+    <text
+       id="text896-9"
+       y="34.05481"
+       x="-130.62595"
+       style="font-style:normal;font-weight:normal;font-size:6.46428px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.161607"
+       xml:space="preserve"
+       transform="rotate(-90)"><tspan
+         style="stroke-width:0.161607"
+         y="34.05481"
+         x="-130.62595"
+         sodipodi:role="line"
+         id="tspan4550-3">premorbid</tspan></text>
+    <text
+       id="text896-9-0"
+       y="40.707188"
+       x="-130.49762"
+       style="font-style:normal;font-weight:normal;font-size:6.46428px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.161607"
+       xml:space="preserve"
+       transform="rotate(-90)"><tspan
+         style="stroke-width:0.161607"
+         y="40.707188"
+         x="-130.49762"
+         sodipodi:role="line"
+         id="tspan4550-3-6">deficit</tspan></text>
     <text
        id="text896-6"
        y="92.528755"
@@ -392,9 +469,9 @@
          y="144.65141"
          x="-227.60956"
          sodipodi:role="line"
-         id="tspan4550-7-5-9">septicemia and and septic shock</tspan></text>
+         id="tspan4550-7-5-9">septicemia and septic shock</tspan></text>
     <path
-       style="fill:none;stroke:#008000;stroke-width:1.5;stroke-dasharray:0.75, 0.75;stroke-opacity:1;stroke-dashoffset:0"
+       style="fill:none;stroke:#008000;stroke-width:0.9;stroke-dasharray:1.8,0.9;stroke-opacity:1;stroke-dashoffset:0"
        d="m 210.53274,210.22024 c 0,0 54.42856,-26.83632 77.48511,-21.54465"
        id="path2"
        sodipodi:nodetypes="cc"
