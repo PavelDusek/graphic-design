@@ -30,19 +30,20 @@
      inkscape:pageshadow="2"
      inkscape:zoom="0.98994949"
      inkscape:cx="576.79711"
-     inkscape:cy="420.22346"
+     inkscape:cy="420.72854"
      inkscape:document-units="mm"
      inkscape:current-layer="layer2"
      showgrid="false"
-     inkscape:window-width="1025"
-     inkscape:window-height="496"
+     inkscape:window-width="1920"
+     inkscape:window-height="1080"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:snap-text-baseline="false"
      inkscape:showpageshadow="2"
      inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1" />
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:export-bgcolor="#ffffffff" />
   <metadata
      id="metadata5">
     <rdf:RDF>
@@ -67,26 +68,26 @@
        transform="translate(-21.888115,-4.7134172)"><tspan
          x="256.83719"
          y="77.528374"
-         id="tspan6"><tspan
+         id="tspan2"><tspan
            style="fill:#008000"
-           id="tspan4">effective rehabilitation: </tspan></tspan><tspan
+           id="tspan1">effective rehabilitation: </tspan></tspan><tspan
          x="256.83719"
          y="82.779229"
-         id="tspan8"><tspan
+         id="tspan17"><tspan
            style="fill:#008000"
-           id="tspan7">hemiparesis,
+           id="tspan5">hemiparesis,
 </tspan></tspan><tspan
          x="256.83719"
          y="88.030083"
-         id="tspan10"><tspan
+         id="tspan19"><tspan
            style="fill:#008000"
-           id="tspan9">walking cane
+           id="tspan18">walking cane
 </tspan></tspan><tspan
          x="256.83719"
          y="93.280938"
-         id="tspan13"><tspan
+         id="tspan23"><tspan
            style="fill:#008000"
-           id="tspan12">or walker aid</tspan></tspan></text>
+           id="tspan20">or walker aid</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#000080;fill-opacity:1;stroke:#000080;stroke-width:0.114149"
@@ -96,7 +97,7 @@
        transform="rotate(-0.24579625,7377.165,5278.7387)"><tspan
          x="256.83719"
          y="77.528374"
-         id="tspan14">most probable case</tspan></text>
+         id="tspan25">most probable case</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#008000;fill-opacity:1;stroke:#008000;stroke-width:0.114149"
@@ -106,7 +107,7 @@
        transform="rotate(-0.24579625,-5855.4522,5249.1469)"><tspan
          x="256.83719"
          y="77.528374"
-         id="tspan15">best case</tspan></text>
+         id="tspan26">best case</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;white-space:pre;inline-size:69.9875;display:inline;fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-width:0.114149"
@@ -116,7 +117,7 @@
        transform="rotate(-0.24579625,20033.566,24821.315)"><tspan
          x="256.83719"
          y="77.528374"
-         id="tspan16">worst case</tspan></text>
+         id="tspan27">worst case</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.44604px;line-height:1.15;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.111151"
